@@ -280,7 +280,7 @@ jobs:
             echo "If this candidate must be abandoned, preserve its tag and draft, reject any npm stage, and patch forward with a new version." >&2
             exit 1
           fi
-      - uses: softprops/action-gh-release@efb35369e0ad2afab669f228072c1b0d510eae64 # v3.0.3
+      - uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
         with:
           tag_name: v${{ needs.classify.outputs.version }}
           draft: true
